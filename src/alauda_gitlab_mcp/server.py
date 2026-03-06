@@ -761,7 +761,7 @@ def list_commits(project_id: str, ref: str = None, limit: int = 20) -> str:
             })
         return json.dumps(results, ensure_ascii=False, indent=2)
     except requests.exceptions.RequestException as e:
-        return json.dumps({"error": f"Failed to list commits: {str(e)}"}}
+        return json.dumps({"error": f"Failed to list commits: {str(e)}"})
 
 
 @mcp.tool()
